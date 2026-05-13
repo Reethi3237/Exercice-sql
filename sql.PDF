@@ -1,0 +1,129 @@
+
+          DEVOIR SQL "bd_air_maroc"
+
+
+RAHARIMANATANJONA 
+Salomonne Stéphanie 
+DASSI L2
+184I25
+
+1-La liste des avion dont la capacitesest superieur a 350 passager 
+ 
+
+2-les numero e les nom des avion  localisé  a Marrakesh :
+ 
+
+3- Les numero des pilote en services et les villes de dep	art de leurs vols
+ 
+		
+4-Touts les numero des pilote en servises de compagnie
+ 
+5-Les nom de pilote domiciles a Meknes dont la salaire est superieur a 2000 HD
+ 
+6-les avion (numero et nom) localiser 	 a Marrakech ou dont la capacite est inferieur a 350 passage:
+ 
+7-les numero des pilote qui ne sont pas en services :
+ 
+8-les numeros des vols effectues au depart de Marrakech  par les pilote de Meknès ;
+ 
+9- les vols effectues par les avion qui n'est pas localises a Marrakesh :
+ 
+10- les ville deserves a partir de la  ville d'arriver d'un vol au depart de Guelmin
+ 
+
+11-Donner les noms des pilote ainsi que les vols qu'il assurent:
+ 
+12-le num de pilote et nom de l'avion qu'ils pilotent
+ 
+13-Donner les vols 'numero, ville depart,ville arrives) avec le nom pilote
+ 
+14-affichage  des nom des avion utiliser pour les vols de depart de casablanca:
+ 
+
+15- Les noms des pilote qui pilotent  des avion de capacite superieur a 300 passageres
+ 
+16- les pilote et les villes d'arrivesbde leurs vols:
+ 
+
+17-les vols avec les information complète  des pilote et des avion 
+ 
+18- les nom de pilote qui gagnent plus que le salaire moyenne
+ 
+19-les avions ayant une capacites superiur  a celle de l'avion numero 101
+ 
+20- Les pilotes qui n'ont jamais effectue de viol
+ 
+
+21-les villes de depart des vols effectues par des pilotes habitent Marrakech 
+ 
+22-creation une vue contenat les vols avec le nom du pilote et le nom de l'avion
+ 
+23 - Creation une  vue des pilotes ayant un salaire superieur a 1500 DH
+ 
+24-les donnes de la vues creer precedent
+ 
+
+25-suppresion de vue
+ 
+26-creer une vue contenant uniquement les vols au depart de Marrakech
+ 
+27-creation de nouvels utilisateurs nommes user_air
+ 
+
+28-la droit de consulter la table PILOTE
+ 
+29-les droits d'insertion sur table VOL
+ 
+30-Retirer le droit de suppresion sur la bd_air_maroc 
+ 
+
+31-touts les privileges sur la base bd_air_maroc
+ 
+
+32-une role gestion_vol et lui atribue des droitd sur la tables VOL
+ 
+
+33-affecter le role de l'utilisateur 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
